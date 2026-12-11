@@ -1,0 +1,33 @@
+[project]
+name = "ai-news-generator"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Akshat", email = "akshatmantri2007@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "anthropic>=2.17.0",
+    "beautifulsoup4>=4.15.0",
+    "feedparser>=6.0.14",
+    "httpx>=0.29.0",
+    "markdown>=3.11.4",
+    "psycopg[binary]>=3.3.9",
+    "pydantic-settings>=2.16.4",
+    "python-dotenv>=1.2.4",
+    "pyyaml>=6.0.4",
+    "resend>=2.56.3",
+    "sqlalchemy>=2.1.9",
+    "trafilatura>=2.4.0",
+    "youtube-transcript-api>=1.2.6",
+]
+
+[build-system]
+requires = ["uv_build>=0.12.0,<0.13.0"]
+build-backend = "uv_build"
+
+# Our code lives in ./app (not src/ai_news_generator), so install that package.
+[tool.uv.build-backend]
+module-name = "app"
+module-root = ""

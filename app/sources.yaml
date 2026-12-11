@@ -1,0 +1,10 @@
+# Each YouTube entry can be a channel id (UC...), an @handle, or a channel URL.
+youtube:
+  - "@TwoMinutePapers"
+  - "@AndrejKarpathy"
+  - "@aiexplained-official"
+  - "@YannicKilcher"
+  - "@matthew_berman"
+  - "@anthropic-ai"
+
+blogs: []
